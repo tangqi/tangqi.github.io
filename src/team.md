@@ -12,6 +12,8 @@ Our team has been supported by DOE Office of Science ASCR, FES and SciDAC progra
 
 
 ### PhD Students at GT
+* <ins>Anna Ernst</ins>, CSE, 2027–present
+    * BS in CS and Math from UT Dallas and MS in CSE from GT. She is a full-time GRA at LANL.
 * <ins>Alejo Ballester</ins>, Physics and CSE, 2025–present
     * BS in Biomedical Engineering from Florida. He is a summer intern at LANL.
 * <ins>Tage Burnett</ins>, CSE, 2025–present
@@ -33,21 +35,22 @@ Our team has been supported by DOE Office of Science ASCR, FES and SciDAC progra
 
 ### PhD Students at Other Universities
 * <ins>Emmanouil (Manolis) G. Drimalas</ins>, Physics, University of Arizona, 2024–present
-    * He is a summer intern and long-term student at LANL.
-    * My role: co-advisor with Federico Fraschetti (CfA at Harvard, primary)
+    * He is a summer intern and part-time GRA at LANL.
+    * My role: co-advisor with Federico Fraschetti (CfA at Harvard)
 * <ins>Mandela B. Quashie</ins>, Computational Math, Michigan State University, 2023–present
     * He is a summer intern at LANL.
-    * My role: co-advisor with Andrew Christlieb (MSU, primary)
+    * My role: co-advisor with Andrew Christlieb (MSU)
 
+<!-- 
 ### Master's Students at GT
-* <ins>Anna Ernst</ins>, CSE, 2026–present
-    * BS in CS and Math from UT Dallas. She is a full-time GRA at LANL.
+
 
 ### Undergraduate Students at GT
 * <ins>Elliot Day</ins>, CS, 2026–present
 
 ### Visiting Students at GT
 * <ins>Ilias Georgiou</ins>, MS student from National Technical University of Athens (NTUA), 2026–present
+ -->
 
 ----
 
@@ -56,26 +59,27 @@ Our team has been supported by DOE Office of Science ASCR, FES and SciDAC progra
 ### Postdocs
 * [<ins>Daniel Serino</ins>](https://scholar.google.com/citations?user=TUTN7asAAAAJ&hl=en), T-5, Los Alamos National Laboratory, 2022–2024
     * Placement: Staff Scientist, T-5, Los Alamos National Laboratory
-    * My role: mentor
+    * Current: Research Scientist, The Nuclear Company
 * [<ins>Allen Alvarez-Loya</ins>](https://scholar.google.com/citations?user=SU--HvcAAAAJ&hl=en), NSF MPS-Ascend postdoc fellowship, T-5, Los Alamos National Laboratory, 2022–2025
     * Placement: ISTI postdoc fellow, T-5, Los Alamos National Laboratory
-    * My role: mentor
 * [<ins>Oleksii Beznosov</ins>](https://scholar.google.com/citations?user=GRvnZ4cAAAAJ&hl=en), T-5, Los Alamos National Laboratory, 2022–2025
     * Placement: Staff Scientist, T-5, Los Alamos National Laboratory
-    * My role: co-mentor
 
 ### Master's Students at GT
-* <ins>Jiya Varma</ins>, CS, BS/MS (President’s Undergraduate Research Award), 2025–2026
+* <ins>Anna Ernst</ins>, CSE, 2026
+* <ins>Jiya Varma</ins>, CS (President’s Undergraduate Research Award), 2025–2026
 
 ### Undergraduate Students at GT
-* <ins>Miles Hauck</ins>, EE, 2025
-* <ins>Connor Kelly</ins>, NE, 2025–2026
 * <ins>[Hao Wang](https://haowangmath.org/)</ins>, Applied Math, 2025–2026
+* <ins>Elliot Day</ins>, CS, 2026
+* <ins>Connor Kelly</ins>, NE, 2025–2026
+* <ins>Miles Hauck</ins>, EE, 2025
 
 ### Student Interns at GT
+* <ins>Ilias Georgiou</ins>, MS student from National Technical University of Athens (NTUA), 2026
+* <ins>Yicong (Eddy) Luo</ins>, PhD student in CS, summer 2026
 * <ins>Janani Murugan</ins>, UG in Biochemistry and CS, 2025–2026
 * <ins>Saisruthi Bandla</ins>, MS in AE, summer 2025
-* <ins>Yicong (Eddy) Luo</ins>, PhD student in CS, summer 2026
 
 ### Student Interns at LANL
 * <ins>Christian Engman</ins>, UG student in CS (DOE SULI fellow), 2025–2026

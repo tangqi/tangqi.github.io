@@ -194,24 +194,36 @@
 <p class="journal-note">and others.</p>
 </div>
 
-
-### Workshop Organization
+### Conference Committee Activities
 
 <div class="entry-list">
+<div class="entry">
+<div class="entry-body"><span class="entry-title">SC27: The International Conference for High Performance Computing, Networking, Storage, and Analysis</span><span class="entry-meta">Program committee · Algorithms track</span></div>
+<div class="entry-date">November 2027</div>
+</div>
+</div>
+
+### Workshop Committee Activities
+
+<div class="entry-list">
+<div class="entry">
+<div class="entry-body"><span class="entry-title"><a href="https://cse.gatech.edu/GSCS2027">Georgia Scientific Computing Symposium 2027</a></span><span class="entry-meta">Organizing committee · Atlanta GA</span></div>
+<div class="entry-date">February 2027</div>
+</div>
 <div class="entry">
 <div class="entry-body"><span class="entry-title"><a href="https://mfem.org/workshop/">6th MFEM Community Workshop</a></span><span class="entry-meta">Lead organizer · Atlanta GA</span></div>
 <div class="entry-date">September 2026</div>
 </div>
 <div class="entry">
-<div class="entry-body"><span class="entry-title"><a href="https://mfem.org/workshop25/">5th MFEM Community Workshop</a></span><span class="entry-meta">Member of the organizing committee · Portland OR</span></div>
+<div class="entry-body"><span class="entry-title"><a href="https://mfem.org/workshop25/">5th MFEM Community Workshop</a></span><span class="entry-meta">Organizing committee · Portland OR</span></div>
 <div class="entry-date">September 2025</div>
 </div>
 <div class="entry">
-<div class="entry-body"><span class="entry-title"><a href="https://sites.google.com/msu.edu/modeling-beyond-moore/home">LANL Workshop: Algorithms for Multiphysics Models in the Post-Moore’s Law Era</a></span><span class="entry-meta">Member of the organizing committee · Los Alamos NM</span></div>
+<div class="entry-body"><span class="entry-title"><a href="https://sites.google.com/msu.edu/modeling-beyond-moore/home">LANL Workshop: Algorithms for Multiphysics Models in the Post-Moore’s Law Era</a></span><span class="entry-meta">Organizing committee · Los Alamos NM</span></div>
 <div class="entry-date">June 2025</div>
 </div>
 <div class="entry">
-<div class="entry-body"><span class="entry-title"><a href="https://sites.google.com/view/scalebridge/meeting?authuser=0">LANL Workshop: Scale Bridging in Numerical Simulations</a></span><span class="entry-meta">Member of the organizing committee · Los Alamos NM</span></div>
+<div class="entry-body"><span class="entry-title"><a href="https://sites.google.com/view/scalebridge/meeting?authuser=0">LANL Workshop: Scale Bridging in Numerical Simulations</a></span><span class="entry-meta">Organizing committee · Los Alamos NM</span></div>
 <div class="entry-date">April 2024</div>
 </div>
 </div>

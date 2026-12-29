@@ -24,7 +24,7 @@ ML Ph.D. Program Faculty<br>
 
 <div class="col-md-8 bottom cv"  markdown="1">
 <br>
-I am an Assistant Professor in [CSE](https://cse.gatech.edu/) at Georgia Institute of Technology. Prior to joining Georgia Tech, I was a Scientist in the Theoretical Division at Los Alamos National Laboratory (LANL). I am a computational scientist and applied mathematician by training, with a strong interest in physics, particularly **fusion energy** and **plasma physics**. I rely on open-source libraries such as [`MFEM`](https://mfem.org/), [`PETSc`](https://petsc.org/), [`AMReX`](https://amrex-codes.github.io/), [`p4est`](https://www.p4est.org/), [`Overture`](https://www.overtureframework.org/), and [`hypre`](https://hypre.readthedocs.io/) to develop scalable, high-performance numerical solvers. I also work on scientific machine learning (SciML) to enhance traditional solvers.
+I am an Assistant Professor in [CSE](https://cse.gatech.edu/) at Georgia Institute of Technology. Prior to joining Georgia Tech, I was a Staff Scientist in the Theoretical Division at Los Alamos National Laboratory (LANL). I am a computational scientist and applied mathematician by training, with a strong interest in physics, particularly **fusion energy** and **plasma physics**. I rely on open-source libraries such as [`MFEM`](https://mfem.org/), [`PETSc`](https://petsc.org/), [`AMReX`](https://amrex-codes.github.io/), [`p4est`](https://www.p4est.org/), [`Overture`](https://www.overtureframework.org/), and [`hypre`](https://hypre.readthedocs.io/) to develop scalable, high-performance numerical solvers. I also work on scientific machine learning (SciML) to enhance traditional solvers.
 
 <div class="callout" markdown="1">
 ### Open Positions
