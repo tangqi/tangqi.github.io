@@ -5,7 +5,7 @@
 1. H. Wang, C.-W. Shu, and Q. Tang. LGNO: A local–global neural operator for hyperbolic conservation laws, JCP, _in revision_, 2026
 1. X. Xie, X.-Z. Tang, and Q. Tang. A conservative latent neural ODE for stiff collisional–radiative plasma kinetics, MLST, _submitted_, 2026.
 1. M. B. Quashie, J. W. Burby, A. J. Christlieb, and Q. Tang. A structure-preserving decorated particle method for the Vlasov–Poisson System, _submitted_, 2026.
-1. Z. Jorti, Q. Tang, K. Lipnikov, and X.-Z. Tang. A mimetic finite difference based quasi-static magnetohydrodynamic solver for force-free plasmas in tokamak disruptions, _submitted_, 43 pages, 2023.
+1. Z. Jorti, Q. Tang, K. Lipnikov, and X.-Z. Tang. A mimetic finite difference based quasi-static magnetohydrodynamic solver for force-free plasmas in tokamak disruptions, _submitted_, 2023.
 
 ### Journal Publications
 6. R. Zhang, G. Wimmer, Q. Tang. Structure-preserving transfer of Grad–Shafranov equilibria to magnetohydrodynamic solvers, **Journal of Computational Physics**, 568:115369, 2027.
