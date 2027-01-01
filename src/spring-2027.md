@@ -11,9 +11,17 @@
 **Email:** [qtang@gatech.edu](mailto:qtang@gatech.edu) <br>
 **Office Hours:** TBD via [zoom](https://gatech.zoom.us/my/qtang)
 
-**TA:** TBD <br>
-**Email:** TBD <br>
-**Office Hours:** TBD
+**TA1:** Huizhong Xue <br>
+**Email:** [hxue32@gatech.edu](mailto:hxue32@gatech.edu) <br>
+**Office Hours:** TBD at KACB 3121.
+
+**TA2:** Alex de Magalhaes <br>
+**Email:** [amagalhaes7@gatech.edu](mailto:amagalhaes7@gatech.edu) <br>
+**Office Hours:** TBD at KACB 3121 
+
+**TA3:** Weijiang Li <br>
+**Email:** [wli788@gatech.edu](mailto:wli788@gatech.edu) <br>
+**Office Hours:** TBD at KACB 3121 
 
 ----
 
@@ -43,9 +51,12 @@ The weights for the course grade are as follows. Students must score at least 50
 
 Category      | %
 --------------|----
-Homework      | 30%
+Homework      | 20%
+Quizzes       | 10%
 Midterm       | 30%
 Final         | 40%
+
+The midterm will be held in class around **Wednesday, February 24**. A make-up midterm is offered only for documented conflicts arranged with the instructor in advance.
 
 The final course grade will be assigned based on the following scale. Scores are rounded to the nearest integer.
 
@@ -72,6 +83,12 @@ _This is a very clearly written textbook, and we will cover the entire book. You
 * [The Matrix Cookbook](https://ece.uwaterloo.ca/~ece602/MISC/matrixcookbook.pdf), Petersen and Pedersen. _This online book contains many important identities and is incredibly useful._
 
 ----
+### Quiz Policy
+
+There will be about 7 short, unannounced in-class quizzes during the term. Each quiz takes 5-10 minutes, is given at the end of the lecture, and covers material from recent lectures, including that day's. Quizzes are closed book.
+
+The lowest quiz score is dropped. There are no make-up quizzes; the dropped score is intended to cover absences for any reason.
+
 ### Homework Policy
 
 All homework is due by the EOD (11:59pm).
